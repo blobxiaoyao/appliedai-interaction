@@ -1,0 +1,10 @@
+{
+  "origins": [
+    "http://localhost:4321",
+    "http://localhost:3000",
+    "https://appliedaihub.org"
+  ],
+  "originsRegex": [
+    "^http://localhost:\\d+$"
+  ]
+}
